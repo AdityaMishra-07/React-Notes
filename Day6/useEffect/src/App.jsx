@@ -7,23 +7,23 @@ export default function App() {
   // const [showtimer, setShowtimer] = useState(false);
   return (
     <div>
-      
+
       {/* 1. Loading and Error state: - useEffect Hook - 1[After Render Method ] */}
       {/* <Loading /> */}
 
       {/* 2. useEffect Hook -2  [ updating phase] */}
       {/* .Todo App using the useEffect hook [ Pagination task ] */}
-      {/* <Pagination/> */}
-      
+      <Pagination />
+
       {/* 3. Timer  Unmount Phase*/}
-    
-    {/* <div className="App">
+
+      {/* <div className="App">
       {showtimer && <Timers />}
       <button onClick={() => setShowtimer(!showtimer)}>
         {showtimer ? "Hide Timer" : "show timer"}
       </button>
     </div> */}
- 
+
     </div>
   );
 }
